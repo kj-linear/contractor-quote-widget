@@ -1368,6 +1368,7 @@
     /* Unified accessible keyboard focus rings */
     .btn-tear-dispatch:focus-visible,
     .btn-ticket-send:focus-visible,
+    .ticket-demo-upgrade-btn:focus-visible,
     .term-stamp-btn:focus-visible,
     .channel-tile:focus-visible,
     .rocker-switch-tile:focus-visible,
@@ -1576,6 +1577,55 @@
       overflow-y: auto;
     }
 
+    /* Demo-Only Upgrade Strip (Inside Result Ticket) */
+    .ticket-demo-upgrade {
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+      padding: 12px 13px;
+      border-radius: 7px;
+      background: var(--ticket-accent-soft);
+      border: 1px dashed var(--ticket-accent-border);
+    }
+
+    .ticket-demo-upgrade-copy {
+      font-size: 12.5px;
+      line-height: 1.4;
+      color: var(--ticket-secondary);
+      margin: 0;
+    }
+
+    .ticket-demo-upgrade-copy strong {
+      color: var(--ticket-text);
+    }
+
+    .ticket-demo-upgrade-btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+      width: 100%;
+      padding: 9px 12px;
+      border-radius: 6px;
+      background: #FFFFFF;
+      border: 1.5px solid var(--ticket-accent);
+      color: var(--ticket-accent);
+      font-size: 13px;
+      font-weight: 700;
+      text-decoration: none;
+      min-height: 38px;
+      transition: background-color 0.15s ease, color 0.15s ease, transform 0.08s cubic-bezier(0.16, 1, 0.3, 1);
+    }
+
+    .ticket-demo-upgrade-btn:hover {
+      background: var(--ticket-accent);
+      color: var(--ticket-btn-text);
+    }
+
+    .ticket-demo-upgrade-btn:active {
+      transform: translateY(1px);
+    }
+
     .barcode-block {
       text-align: center;
       padding: 10px 8px 4px;
@@ -1690,6 +1740,7 @@
       .deck-action-btn:active,
       .btn-tear-dispatch:active,
       .btn-ticket-send:active,
+      .ticket-demo-upgrade-btn:active,
       .embed-exit-pill:active,
       .thermal-paper-slip.is-feeding,
       .thermal-paper-slip.is-printing,
@@ -1935,6 +1986,21 @@
                   <pre class="carbon-pre-box" id="slipPreview"></pre>
                 </div>
               </div>
+            </div>
+
+            <div class="ticket-demo-upgrade">
+              <p class="ticket-demo-upgrade-copy">
+                <strong>Embed this calculator on your site:</strong> Get all 5 trades, 3 themes, and 100% white-label HTML with zero monthly fees.
+              </p>
+              <a
+                class="ticket-demo-upgrade-btn"
+                href="https://kebadli.gumroad.com/l/contractor-quote-widget"
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                <span>Get 5-Trade HTML Bundle — $29</span>
+                <span aria-hidden="true">→</span>
+              </a>
             </div>
 
             <div class="barcode-block" id="barcodeBlock">
@@ -3020,7 +3086,6 @@
       if (typeof ResizeObserver !== 'undefined') {
         new ResizeObserver(() => postResizeHeight()).observe(el.widgetRoot);
       }
-
 
       // Allow parent demo showcase page to switch trade & theme seamlessly without iframe reload
       window.addEventListener('message', function (e) {

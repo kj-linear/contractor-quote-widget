@@ -385,15 +385,31 @@
       flex-wrap: wrap;
       align-items: center;
       justify-content: space-between;
-      gap: 12px;
-      padding: 12px 18px;
+      gap: 14px;
+      padding: 14px 18px;
       background: var(--paper);
       border-top: 1.5px solid var(--paper-border);
       font-size: 13.5px;
       color: var(--ink-secondary);
     }
 
-    .demo-footnote-bar a {
+    .demo-footnote-actions {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 12px;
+      flex-shrink: 0;
+    }
+
+    .demo-cta-btn {
+      padding: 9px 15px;
+      min-height: 38px;
+      font-size: 13.5px;
+      color: #FFFFFF;
+      text-decoration: none;
+    }
+
+    .demo-compare-link {
       font-weight: 700;
       color: var(--accent);
       text-decoration: underline;
@@ -843,7 +859,7 @@
 
           <div class="hero-cta-stack">
             <div class="hero-cta-row">
-              <a class="btn-primary" data-buy-link="single" href="#pricing">Buy Bundle — $29</a>
+              <a class="btn-primary" data-buy-link="single" href="https://kebadli.gumroad.com/l/contractor-quote-widget" target="_blank" rel="noopener noreferrer">Buy Bundle — $29</a>
               <a class="btn-secondary" href="#pricing">Agency License</a>
             </div>
             <p class="hero-facts">
@@ -901,8 +917,11 @@
           </div>
 
           <div class="demo-footnote-bar">
-            <span>You are interacting with the real embedded widget (2 of 5 trades unlocked above). Drag the slider or click <strong>Request Official Booking</strong> to test the live quote slip.</span>
-            <a href="#pricing">Unlock all 5 trades + clean source code →</a>
+            <span><strong>Like this live quote widget?</strong> Unlock all 5 trades (Plumbing, Roofing, HVAC, Electrical, Painting) plus clean white-label source code and zero monthly fees.</span>
+            <div class="demo-footnote-actions">
+              <a class="btn-primary demo-cta-btn" data-buy-link="single" href="https://kebadli.gumroad.com/l/contractor-quote-widget" target="_blank" rel="noopener noreferrer">Get 5-Trade Bundle — $29</a>
+              <a class="demo-compare-link" href="#pricing">Compare licenses</a>
+            </div>
           </div>
         </div>
       </div>
@@ -1092,7 +1111,7 @@
               </li>
             </ul>
 
-            <a class="btn-secondary tier-cta" data-buy-link="single" href="#pricing">Get Single-Site License — $29</a>
+            <a class="btn-secondary tier-cta" data-buy-link="single" href="https://kebadli.gumroad.com/l/contractor-quote-widget" target="_blank" rel="noopener noreferrer">Get Single-Site License — $29</a>
           </div>
 
           <!-- Agency / Freelancer License -->
@@ -1133,7 +1152,7 @@
               </li>
             </ul>
 
-            <a class="btn-primary tier-cta" data-buy-link="agency" href="#pricing">Get Agency License — $79</a>
+            <a class="btn-primary tier-cta" data-buy-link="agency" href="https://kebadli.gumroad.com/l/contractor-quote-widget" target="_blank" rel="noopener noreferrer">Get Agency License — $79</a>
           </div>
         </div>
 
@@ -1199,8 +1218,8 @@
        === STEP 3 CONFIG: PASTE YOUR GUMROAD CHECKOUT URLS HERE ===================
        ============================================================================ */
     const BUY_LINKS = {
-      single: 'https://gumroad.com/l/YOUR-CONTRACTORQUOTE-SINGLE',
-      agency: 'https://gumroad.com/l/YOUR-CONTRACTORQUOTE-AGENCY'
+      single: 'https://kebadli.gumroad.com/l/contractor-quote-widget',
+      agency: 'https://kebadli.gumroad.com/l/contractor-quote-widget'
     };
 
     (function () {
